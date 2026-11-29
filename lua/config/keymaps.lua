@@ -175,6 +175,13 @@ map("n", "<leader>et", explorer.toggle_hidden)
 -- NOTE: OUTLINE
 map("n", "<leader>ol", "<cmd>topleft Outline<CR>")
 
+-- NOTE: DATABASES
+
+map("n", "<Leader>db", "<cmd>DBUI<CR>", { desc = "Open database UI" })
+map("n", "<Leader>dt", "<cmd>DBUIToggle<CR>", { desc = "Toggle database UI" })
+map("n", "<Leader>da", "<cmd>DBUIAddConnection<CR>", { desc = "Add database connection" })
+map("n", "<Leader>df", "<cmd>DBUIFindBuffer<CR>", { desc = "Find query buffer in database UI" })
+
 -- NOTE: DIFF
 
 -- Open working tree changes against the latest commit
