@@ -11,7 +11,10 @@ return {
     "DBUIFindBuffer",
   },
   init = function()
-    -- Your DBUI configuration
     vim.g.db_ui_use_nerd_fonts = 1
+
+    if not vim.env.PGCONNECT_TIMEOUT or vim.env.PGCONNECT_TIMEOUT == "" then
+      vim.env.PGCONNECT_TIMEOUT = "10"
+    end
   end,
 }
