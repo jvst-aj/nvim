@@ -2,6 +2,9 @@ return {
   {
     "neovim/nvim-lspconfig",
     opts = {
+      inlay_hints = {
+        exclude = { "vue", "typescript", "typescriptreact" },
+      },
       servers = {
         vtsls = { enabled = false },
         ts_ls = { enabled = false },
